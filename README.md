@@ -1,28 +1,36 @@
-# Math Study App
+# 🧮 Math Study App
 
-**Math Study** — это настольное приложение для изучения математики, созданное для участия в Congressional App Challenge. Оно помогает школьникам практиковать различные темы в удобном темпе.
+**Math Study** is a desktop math practice app built for the **Congressional App Challenge**. It helps students practice a wide range of math topics at their own pace, with instant feedback and progress that stays on their own device.
 
-## 🎯 О проекте
-Приложение предлагает тренировочные вопросы по 10 темам (сложение, дроби, геометрия и др.) трех уровней сложности. Вопросы берутся из локальной базы данных `math_database.json`. Прогресс сохраняется локально, что позволяет возвращаться к слабым темам.
+## 🎯 About the Project
 
-**Ключевые возможности:**
-- 300 вопросов в 10 темах и 3 уровнях сложности.
-- Персонализированная практика на основе предыдущих ошибок.
-- Режим повторения пропущенных вопросов.
-- Встроенный графический калькулятор функций.
-- Сохранение прогресса и статистики на устройстве.
-- Работает офлайн, не требует регистрации.
+The app offers practice questions across **10 topics** and **3 difficulty levels**. All questions live in a local database (`math_database.json`), and your progress is saved locally, so you can always come back and focus on the topics you find hardest.
 
-## 🛠️ Технологии
-- **Язык:** Python 3
-- **GUI:** Tkinter (встроенная библиотека)
-- **Данные:** JSON
-- **Библиотеки:** `tkinter`, `json`, `os`, `random`, `re`, `math`, `time`
+**Key features:**
+- 📚 **300 questions** across 10 topics and 3 difficulty levels.
+- 🎯 **Personalized practice** based on your previous mistakes.
+- 🔁 **Review mode** to retry questions you missed.
+- 📈 **Progress dashboard** with per-topic accuracy.
+- 📉 **Built-in function grapher** for expressions like `x^2` or `sin(x)`.
+- ⏱️ **Quiz timer** and a standalone stopwatch.
+- 💾 **Local progress saving** — no account, no tracking.
+- 📴 **Works fully offline**, no sign-up required.
 
-## 🚀 Как запустить
-1.  Убедитесь, что у вас установлен **Python 3**.
-2.  Скачайте или клонируйте этот репозиторий.
-3.  Убедитесь, что файлы `studyapp.py` и `math_database.json` находятся в одной папке.
-4.  Откройте терминал в этой папке и выполните:
-    ```bash
-    python studyapp.py
+## 🛠️ Tech Stack
+
+- **Language:** Python 3
+- **GUI:** Tkinter (standard library)
+- **Data:** JSON
+- **Modules used:** `tkinter`, `json`, `os`, `random`, `re`, `math`, `time`
+
+No third-party packages are required.
+
+## 🚀 How to Run
+
+1. Make sure **Python 3** is installed on your computer.
+2. Download or clone this repository.
+3. Make sure `studyapp.py` and `math_database.json` are in the **same folder**.
+4. Open a terminal in that folder and run:
+
+   ```bash
+   python studyapp.py
